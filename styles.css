@@ -11,3 +11,9 @@
 .focus-controls .focus-start{background:#ffffff24;color:white;border:1px solid #ffffff55}
 .focus-secondary{background:#ffffff12;color:white;border:1px solid #ffffff40}
 .focus-controls button:disabled{opacity:.45;cursor:not-allowed}
+
+/* Quick task status action */
+.task-progress-btn{background:var(--green2);color:var(--green);border:1px solid var(--line);border-radius:7px;padding:6px 8px;font-size:10px;font-weight:700;white-space:nowrap}
+.task-progress-btn:hover{filter:brightness(.96)}
+.task-progress-btn.is-active{background:var(--green);color:#fff;border-color:var(--green);cursor:default}
+@media(max-width:680px){.task-progress-btn{padding:5px 6px;font-size:9px}}
